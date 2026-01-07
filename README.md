@@ -1,0 +1,6 @@
+## Semiconductor Process Interpretation
+
+This project analyzes time-series sensor data collected during wafer processing to assess equipment health and process stability in semiconductor manufacturing.
+Each time series represents a single wafer run, where machine sensors continuously monitor behavior such as pressure, temperature, plasma conditions, or mechanical vibration while the wafer is being processed. Under normal conditions, these signals follow stable and repeatable patterns, indicating that the equipment is operating within expected process limits.
+Abnormal signal patterns—such as spikes, drift, or sudden shifts—serve as early warning signs of potential equipment or process issues. Detecting these deviations early allows service and process engineers to investigate tools, make adjustments, or schedule maintenance before yield loss or unplanned downtime occurs.
+By monitoring sensor behavior over time, this approach mirrors how real semiconductor service teams evaluate tool health, reduce operational risk, and ensure consistent production of high-quality devices.
