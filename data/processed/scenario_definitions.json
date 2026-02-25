@@ -1,0 +1,159 @@
+{
+  "scenario_definitions": [
+    {
+      "feature": "mean_shift",
+      "direction": "high",
+      "name": "high_drift"
+    },
+    {
+      "feature": "mean_shift",
+      "direction": "low",
+      "name": "low_drift"
+    },
+    {
+      "feature": "std",
+      "direction": "high",
+      "name": "high_variance"
+    },
+    {
+      "feature": "std",
+      "direction": "low",
+      "name": "low_variance"
+    },
+    {
+      "feature": "spike_count",
+      "direction": "high",
+      "name": "high_spikes"
+    },
+    {
+      "feature": "spike_count",
+      "direction": "low",
+      "name": "low_spikes"
+    },
+    {
+      "feature": "dist_to_healthy",
+      "direction": "high",
+      "name": "far_from_healthy"
+    },
+    {
+      "feature": "dist_to_healthy",
+      "direction": "low",
+      "name": "close_to_healthy"
+    },
+    {
+      "feature": "phase1_std",
+      "direction": "high",
+      "name": "phase1_unstable"
+    },
+    {
+      "feature": "phase2_std",
+      "direction": "high",
+      "name": "phase2_unstable"
+    }
+  ],
+  "baseline_abnormal_rate": 0.1064,
+  "all_rates": [
+    {
+      "scenario": "close_to_healthy",
+      "n_runs": 1791,
+      "n_abnormal": 0,
+      "abnormal_rate": 0.0,
+      "baseline_rate": 0.1064,
+      "enrichment": 0.0
+    },
+    {
+      "scenario": "far_from_healthy",
+      "n_runs": 1791,
+      "n_abnormal": 95,
+      "abnormal_rate": 0.053,
+      "baseline_rate": 0.1064,
+      "enrichment": 0.5
+    },
+    {
+      "scenario": "high_drift",
+      "n_runs": 1791,
+      "n_abnormal": 151,
+      "abnormal_rate": 0.0843,
+      "baseline_rate": 0.1064,
+      "enrichment": 0.79
+    },
+    {
+      "scenario": "high_spikes",
+      "n_runs": 1772,
+      "n_abnormal": 81,
+      "abnormal_rate": 0.0457,
+      "baseline_rate": 0.1064,
+      "enrichment": 0.43
+    },
+    {
+      "scenario": "high_variance",
+      "n_runs": 1791,
+      "n_abnormal": 6,
+      "abnormal_rate": 0.0034,
+      "baseline_rate": 0.1064,
+      "enrichment": 0.03
+    },
+    {
+      "scenario": "low_drift",
+      "n_runs": 1791,
+      "n_abnormal": 428,
+      "abnormal_rate": 0.239,
+      "baseline_rate": 0.1064,
+      "enrichment": 2.25
+    },
+    {
+      "scenario": "low_spikes",
+      "n_runs": 1283,
+      "n_abnormal": 321,
+      "abnormal_rate": 0.2502,
+      "baseline_rate": 0.1064,
+      "enrichment": 2.35
+    },
+    {
+      "scenario": "low_variance",
+      "n_runs": 1791,
+      "n_abnormal": 7,
+      "abnormal_rate": 0.0039,
+      "baseline_rate": 0.1064,
+      "enrichment": 0.04
+    },
+    {
+      "scenario": "phase1_unstable",
+      "n_runs": 1791,
+      "n_abnormal": 29,
+      "abnormal_rate": 0.0162,
+      "baseline_rate": 0.1064,
+      "enrichment": 0.15
+    },
+    {
+      "scenario": "phase2_unstable",
+      "n_runs": 1791,
+      "n_abnormal": 0,
+      "abnormal_rate": 0.0,
+      "baseline_rate": 0.1064,
+      "enrichment": 0.0
+    }
+  ],
+  "over_represented": [
+    {
+      "scenario": "low_spikes",
+      "n_runs": 1283,
+      "n_abnormal": 321,
+      "abnormal_rate": 0.2502,
+      "baseline_rate": 0.1064,
+      "enrichment": 2.35
+    },
+    {
+      "scenario": "low_drift",
+      "n_runs": 1791,
+      "n_abnormal": 428,
+      "abnormal_rate": 0.239,
+      "baseline_rate": 0.1064,
+      "enrichment": 2.25
+    }
+  ],
+  "percentiles_used": {
+    "p_low": 25,
+    "p_high": 75
+  }
+}

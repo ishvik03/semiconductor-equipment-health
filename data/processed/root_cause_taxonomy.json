@@ -1,0 +1,182 @@
+{
+  "root_cause_rules": [
+    {
+      "id": "spike_dominant",
+      "name": "Spike-dominant anomaly",
+      "description": "High spike count, high dist_to_healthy. Sudden jumps in signal.",
+      "indicators": [
+        "high spike_count",
+        "high dist_to_healthy"
+      ],
+      "likely_causes": [
+        "Contamination",
+        "Plasma instability",
+        "Sensor fault"
+      ],
+      "suggested_actions": [
+        "Check chamber clean status",
+        "Review plasma recipe",
+        "Verify sensor calibration"
+      ]
+    },
+    {
+      "id": "drift_dominant",
+      "name": "Drift-dominant anomaly",
+      "description": "High mean_shift or linear_trend, gradual change over time.",
+      "indicators": [
+        "high mean_shift",
+        "high |linear_trend|"
+      ],
+      "likely_causes": [
+        "Equipment wear",
+        "Recipe drift",
+        "Chamber conditioning"
+      ],
+      "suggested_actions": [
+        "Schedule preventive maintenance",
+        "Verify recipe parameters",
+        "Extend conditioning"
+      ]
+    },
+    {
+      "id": "far_flat",
+      "name": "Far from healthy but flat",
+      "description": "High dist_to_healthy, low spike count. Deviates from baseline without sharp spikes.",
+      "indicators": [
+        "high dist_to_healthy",
+        "low spike_count"
+      ],
+      "likely_causes": [
+        "Process shift",
+        "Baseline drift",
+        "Different recipe variant"
+      ],
+      "suggested_actions": [
+        "Compare to recent baseline",
+        "Check recipe version",
+        "Review process limits"
+      ]
+    },
+    {
+      "id": "mild_deviation",
+      "name": "Mild / borderline deviation",
+      "description": "Lower dist_to_healthy, moderate features. Close to normal but flagged.",
+      "indicators": [
+        "low dist_to_healthy",
+        "moderate spike_count"
+      ],
+      "likely_causes": [
+        "Normal variation",
+        "Edge case",
+        "Early degradation"
+      ],
+      "suggested_actions": [
+        "Monitor trend",
+        "Compare to similar runs",
+        "Consider tightening limits"
+      ]
+    }
+  ],
+  "cluster_mappings": [
+    {
+      "cluster": 0,
+      "n_runs": 432,
+      "profile": {
+        "mean_dist_to_healthy": 11.29,
+        "mean_spike_count": 0.8,
+        "mean_mean_shift": -0.6176
+      },
+      "root_causes": [
+        {
+          "id": "drift_dominant",
+          "name": "Drift-dominant anomaly",
+          "likely_causes": [
+            "Equipment wear",
+            "Recipe drift",
+            "Chamber conditioning"
+          ],
+          "suggested_actions": [
+            "Schedule preventive maintenance",
+            "Verify recipe parameters",
+            "Extend conditioning"
+          ]
+        }
+      ]
+    },
+    {
+      "cluster": 1,
+      "n_runs": 60,
+      "profile": {
+        "mean_dist_to_healthy": 14.34,
+        "mean_spike_count": 2.65,
+        "mean_mean_shift": 0.4581
+      },
+      "root_causes": [
+        {
+          "id": "spike_dominant",
+          "name": "Spike-dominant anomaly",
+          "likely_causes": [
+            "Contamination",
+            "Plasma instability",
+            "Sensor fault"
+          ],
+          "suggested_actions": [
+            "Check chamber clean status",
+            "Review plasma recipe",
+            "Verify sensor calibration"
+          ]
+        }
+      ]
+    },
+    {
+      "cluster": 2,
+      "n_runs": 39,
+      "profile": {
+        "mean_dist_to_healthy": 14.37,
+        "mean_spike_count": 4.62,
+        "mean_mean_shift": -0.0736
+      },
+      "root_causes": [
+        {
+          "id": "spike_dominant",
+          "name": "Spike-dominant anomaly",
+          "likely_causes": [
+            "Contamination",
+            "Plasma instability",
+            "Sensor fault"
+          ],
+          "suggested_actions": [
+            "Check chamber clean status",
+            "Review plasma recipe",
+            "Verify sensor calibration"
+          ]
+        }
+      ]
+    },
+    {
+      "cluster": 3,
+      "n_runs": 134,
+      "profile": {
+        "mean_dist_to_healthy": 14.68,
+        "mean_spike_count": 0.28,
+        "mean_mean_shift": 0.3766
+      },
+      "root_causes": [
+        {
+          "id": "far_flat",
+          "name": "Far from healthy but flat",
+          "likely_causes": [
+            "Process shift",
+            "Baseline drift",
+            "Different recipe variant"
+          ],
+          "suggested_actions": [
+            "Compare to recent baseline",
+            "Check recipe version",
+            "Review process limits"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "generated_at": "2026-02-25T17:55:59.133028",
+  "disclaimer": "Statistical patterns only. Hypotheses require domain validation.",
+  "scenario_baseline_rate": 0.1064,
+  "over_represented_scenarios": [
+    {
+      "scenario": "low_spikes",
+      "n_runs": 1283,
+      "n_abnormal": 321,
+      "abnormal_rate": 0.2502,
+      "baseline_rate": 0.1064,
+      "enrichment": 2.35
+    },
+    {
+      "scenario": "low_drift",
+      "n_runs": 1791,
+      "n_abnormal": 428,
+      "abnormal_rate": 0.239,
+      "baseline_rate": 0.1064,
+      "enrichment": 2.25
+    }
+  ],
+  "cluster_hypotheses": [
+    {
+      "cluster": 0,
+      "n_runs": 432,
+      "profile": {
+        "mean_dist_to_healthy": 11.29,
+        "mean_spike_count": 0.8,
+        "mean_mean_shift": -0.6176
+      },
+      "hypotheses": [
+        {
+          "pattern": "Drift-dominant anomaly",
+          "hypothesis": "Consider investigating: Equipment wear, Recipe drift, Chamber conditioning",
+          "confidence": "moderate",
+          "suggested_investigations": [
+            "Schedule preventive maintenance",
+            "Verify recipe parameters",
+            "Extend conditioning"
+          ],
+          "caveat": "Verify with maintenance logs, recipe data, and tool context before acting."
+        }
+      ]
+    },
+    {
+      "cluster": 1,
+      "n_runs": 60,
+      "profile": {
+        "mean_dist_to_healthy": 14.34,
+        "mean_spike_count": 2.65,
+        "mean_mean_shift": 0.4581
+      },
+      "hypotheses": [
+        {
+          "pattern": "Spike-dominant anomaly",
+          "hypothesis": "Consider investigating: Contamination, Plasma instability, Sensor fault",
+          "confidence": "higher",
+          "suggested_investigations": [
+            "Check chamber clean status",
+            "Review plasma recipe",
+            "Verify sensor calibration"
+          ],
+          "caveat": "Verify with maintenance logs, recipe data, and tool context before acting."
+        }
+      ]
+    },
+    {
+      "cluster": 2,
+      "n_runs": 39,
+      "profile": {
+        "mean_dist_to_healthy": 14.37,
+        "mean_spike_count": 4.62,
+        "mean_mean_shift": -0.0736
+      },
+      "hypotheses": [
+        {
+          "pattern": "Spike-dominant anomaly",
+          "hypothesis": "Consider investigating: Contamination, Plasma instability, Sensor fault",
+          "confidence": "higher",
+          "suggested_investigations": [
+            "Check chamber clean status",
+            "Review plasma recipe",
+            "Verify sensor calibration"
+          ],
+          "caveat": "Verify with maintenance logs, recipe data, and tool context before acting."
+        }
+      ]
+    },
+    {
+      "cluster": 3,
+      "n_runs": 134,
+      "profile": {
+        "mean_dist_to_healthy": 14.68,
+        "mean_spike_count": 0.28,
+        "mean_mean_shift": 0.3766
+      },
+      "hypotheses": [
+        {
+          "pattern": "Far from healthy but flat",
+          "hypothesis": "Consider investigating: Process shift, Baseline drift, Different recipe variant",
+          "confidence": "higher",
+          "suggested_investigations": [
+            "Compare to recent baseline",
+            "Check recipe version",
+            "Review process limits"
+          ],
+          "caveat": "Verify with maintenance logs, recipe data, and tool context before acting."
+        }
+      ]
+    }
+  ]
+}
